@@ -1,0 +1,54 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+=======================================================================
+DATASET ATTRIBUTION
+=======================================================================
+
+The file requirements_gold_user_stories.csv in this repository
+is a cleaned derivative of the following original work:
+
+    Dalpiaz, Fabiano (2018), “Requirements data sets (user stories)”, Mendeley Data, V1, 
+	doi: 10.17632/7zbk8zsd8y.1
+    https://data.mendeley.com/datasets/7zbk8zsd8y/1
+    DOI: https://doi.org/10.17632/7zbk8zsd8y.1
+
+The original dataset is published under the Creative Commons Attribution
+4.0 International licence. This derivative is shared under the same
+licence in accordance with CC BY 4.0 terms.
+
+Changes made to the original:
+    14 rows removed where raw_requirement contained the placeholder
+    text "to perform the required action". No other changes made.
+    The raw_requirement column has been reconstructed by the project
+    author (Chayn Hotchandani) based
+    on the original gold-standard user stories following human expert
+    feedback. The gold_user_story column is unchanged.
+
+Required attribution when using or redistributing this file:
+    Dalpiaz, Fabiano (2018), “Requirements data sets (user stories)”, Mendeley Data, V1.
+    doi:https://doi.org/10.17632/7zbk8zsd8y.1. Licensed under CC BY 4.0.
+    Cleaned by Chayn Hotchandani.
+Dalpiaz, F. (2018). Requirements data sets (user stories). data.mendeley.com, [online] 1. doi:https://doi.org/10.17632/7zbk8zsd8y.1.
+
+=======================================================================
+LICENCE TERMS — CC BY 4.0
+=======================================================================
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to:
+
+    Share  — copy and redistribute the material in any medium or format
+    Adapt  — remix, transform, and build upon the material for any
+             purpose, even commercially
+
+Under the following terms:
+
+    Attribution — You must give appropriate credit to the original
+    author (Dalpiaz, 2018), provide a link to the licence, and indicate
+    if changes were made. You may do so in any reasonable manner, but
+    not in any way that suggests the licensor endorses you or your use.
+
+    No additional restrictions 
+
+=======================================================================
